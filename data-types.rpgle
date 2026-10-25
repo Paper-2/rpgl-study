@@ -28,5 +28,3 @@ dcl-proc demoTypes;
   dsply ('date=' + %char(today));
 
   *inlr = *on;
-
-end-proc;
