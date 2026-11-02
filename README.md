@@ -6,6 +6,7 @@ Things I'm picking up on IBM i.
 
 - free-format syntax (**free)
 - data types: packed, zoned, varchar, date, timestamp
+- dcl-s standalone fields vs dcl-ds data structures
 
 ## Examples
 
