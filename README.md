@@ -8,6 +8,7 @@ Things I'm picking up on IBM i.
 - data types: packed, zoned, varchar, date, timestamp
 - dcl-s standalone fields vs dcl-ds data structures
 - control flow: if/else, dow, dou, for
+- dsply for quick debug output
 
 ## Examples
 
