@@ -9,6 +9,7 @@ Things I'm picking up on IBM i.
 - dcl-s standalone fields vs dcl-ds data structures
 - control flow: if/else, dow, dou, for
 - dsply for quick debug output
+- subprocedures: dcl-proc, dcl-pi, return
 
 ## Examples
 
@@ -17,3 +18,4 @@ Things I'm picking up on IBM i.
 | hello-world.rpgle | basic program + dsply |
 | data-types.rpgle | packed/zoned/varchar/date demo |
 | loops.rpgle | for / dow / if-elseif |
+| subproc.rpgle | defining + calling a subprocedure |
