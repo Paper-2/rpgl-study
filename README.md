@@ -11,6 +11,7 @@ Things I'm picking up on IBM i.
 - dsply for quick debug output
 - subprocedures: dcl-proc, dcl-pi, return
 - embedded sql (exec sql) in sqlrpgle
+- calling system apis (QCMDEXC)
 
 ## Examples
 
@@ -21,3 +22,4 @@ Things I'm picking up on IBM i.
 | loops.rpgle | for / dow / if-elseif |
 | subproc.rpgle | defining + calling a subprocedure |
 | sql-fetch.sqlrpgle | embedded SQL SELECT into vars |
+| apis.rpgle | QCMDEXC program call prototype |
