@@ -12,6 +12,7 @@ Things I'm picking up on IBM i.
 - subprocedures: dcl-proc, dcl-pi, return
 - embedded sql (exec sql) in sqlrpgle
 - calling system apis (QCMDEXC)
+- parsing json: data-into + a real parser (yajlinto from yajl)
 
 ## Examples
 
@@ -23,3 +24,4 @@ Things I'm picking up on IBM i.
 | subproc.rpgle | defining + calling a subprocedure |
 | sql-fetch.sqlrpgle | embedded SQL SELECT into vars |
 | apis.rpgle | QCMDEXC program call prototype |
+| json-reader.rpgle | data-into, json object + array |
