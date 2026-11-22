@@ -10,6 +10,7 @@ Things I'm picking up on IBM i.
 - control flow: if/else, dow, dou, for
 - dsply for quick debug output
 - subprocedures: dcl-proc, dcl-pi, return
+- embedded sql (exec sql) in sqlrpgle
 
 ## Examples
 
@@ -19,3 +20,4 @@ Things I'm picking up on IBM i.
 | data-types.rpgle | packed/zoned/varchar/date demo |
 | loops.rpgle | for / dow / if-elseif |
 | subproc.rpgle | defining + calling a subprocedure |
+| sql-fetch.sqlrpgle | embedded SQL SELECT into vars |
