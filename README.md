@@ -13,6 +13,7 @@ Things I'm picking up on IBM i.
 - embedded sql (exec sql) in sqlrpgle
 - calling system apis (QCMDEXC)
 - parsing json: data-into + a real parser (yajlinto from yajl)
+- built-in functions: %trim %scan %subst %dec %diff
 
 ## Examples
 
@@ -25,3 +26,4 @@ Things I'm picking up on IBM i.
 | sql-fetch.sqlrpgle | embedded SQL SELECT into vars |
 | apis.rpgle | QCMDEXC program call prototype |
 | json-reader.rpgle | data-into, json object + array |
+| bifs.rpgle | %trim/%scan/%subst/%dec/%diff |
