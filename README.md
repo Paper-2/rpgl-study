@@ -14,6 +14,7 @@ Things I'm picking up on IBM i.
 - calling system apis (QCMDEXC)
 - parsing json: data-into + a real parser (yajlinto from yajl)
 - built-in functions: %trim %scan %subst %dec %diff
+- error handling: monitor / on-error
 
 ## Examples
 
@@ -27,3 +28,4 @@ Things I'm picking up on IBM i.
 | apis.rpgle | QCMDEXC program call prototype |
 | json-reader.rpgle | data-into, json object + array |
 | bifs.rpgle | %trim/%scan/%subst/%dec/%diff |
+| errors.rpgle | monitor + on-error |
