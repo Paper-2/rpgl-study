@@ -15,6 +15,7 @@ Things I'm picking up on IBM i.
 - parsing json: data-into + a real parser (yajlinto from yajl)
 - built-in functions: %trim %scan %subst %dec %diff
 - error handling: monitor / on-error
+- arrays + ds arrays: dim(), %elem, sorta
 
 ## Examples
 
@@ -29,3 +30,4 @@ Things I'm picking up on IBM i.
 | json-reader.rpgle | data-into, json object + array |
 | bifs.rpgle | %trim/%scan/%subst/%dec/%diff |
 | errors.rpgle | monitor + on-error |
+| arrays.rpgle | dim(), %elem, sorta, likeds array |
