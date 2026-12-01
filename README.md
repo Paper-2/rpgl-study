@@ -41,3 +41,9 @@ on the ibm i itself:
 from my laptop:
 - vscode + the Code for IBM i extension. connects over ssh, edit source members straight on the box, compile with ctrl+e, errors show inline
 - practicing against pub400.com since i don't own an ibm i. free account on a real machine
+
+## Next Up
+
+- file I/O with externally-described files
+- display files (DSPF) / interactive screens
+- service programs and modules
