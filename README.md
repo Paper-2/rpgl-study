@@ -36,7 +36,7 @@ Things I'm picking up on IBM i.
 
 on the ibm i itself:
 - plain .rpgle → `CRTBNDRPG PGM(MYLIB/HELLO) SRCFILE(MYLIB/QRPGLESRC) SRCMBR(HELLO)`
-- .sqlrpgle → `CRTSQLRPGI`, because the sql has to precompile before the rpg compielr sees it. learned that from a compile error
+- .sqlrpgle → `CRTSQLRPGI`, because the sql has to precompile before the rpg compiler sees it. learned that from a compile error
 
 from my laptop:
 - vscode + the Code for IBM i extension. connects over ssh, edit source members straight on the box, compile with ctrl+e, errors show inline
