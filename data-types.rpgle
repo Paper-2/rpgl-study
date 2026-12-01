@@ -3,6 +3,8 @@
 // packed  = 2 digits per byte-ish, the one you actually want
 // zoned   = 1 digit per byte, mostly shows up in old files
 
+ctl-opt main(demoTypes);
+
 // data structures. qualified means i write customer.name
 // instead of bare name, keeps collisions out of the way
 dcl-ds customer qualified;
@@ -11,7 +13,6 @@ dcl-ds customer qualified;
   active ind;
 end-ds;
 
-ctl-opt main(demoTypes);
 dcl-proc demoTypes;
 
   dcl-s qty      packed(7:0) inz(42);

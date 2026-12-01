@@ -3,7 +3,7 @@
 // list, const means the caller's variable can't get mutated
 // inside, which feels backwards until it doesn't
 
-ctl-opt main(program);
+ctl-opt main(program) dftactgrp(*no);
 
 dcl-proc program;
 

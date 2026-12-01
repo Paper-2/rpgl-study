@@ -12,7 +12,8 @@ dcl-proc demoBifs;
   dcl-s days   int(10);
 
   // %trim kills both sides. %triml/%trimr exist too
-  dsply ('user=' + %trim(raw));
+  // note: dsply caps out at 52 chars, so no label on this one
+  dsply %trim(raw);
 
   // %scan returns position or 0
   dsply ('i at pos ' + %char(%scan('z': %trim(raw))));
