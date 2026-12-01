@@ -31,3 +31,13 @@ Things I'm picking up on IBM i.
 | bifs.rpgle | %trim/%scan/%subst/%dec/%diff |
 | errors.rpgle | monitor + on-error |
 | arrays.rpgle | dim(), %elem, sorta, likeds array |
+
+## running this stuff
+
+on the ibm i itself:
+- plain .rpgle → `CRTBNDRPG PGM(MYLIB/HELLO) SRCFILE(MYLIB/QRPGLESRC) SRCMBR(HELLO)`
+- .sqlrpgle → `CRTSQLRPGI`, because the sql has to precompile before the rpg compielr sees it. learned that from a compile error
+
+from my laptop:
+- vscode + the Code for IBM i extension. connects over ssh, edit source members straight on the box, compile with ctrl+e, errors show inline
+- practicing against pub400.com since i don't own an ibm i. free account on a real machine
