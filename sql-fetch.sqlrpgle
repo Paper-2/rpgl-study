@@ -10,6 +10,7 @@ dcl-proc fetchEmp;
   dcl-s empNum  char(6)   inz('000010');
   dcl-s empName varchar(50);
   dcl-s salary  packed(9:2);
+  dcl-s line    char(50);
 
   // :var marks host variables inside the sql
   exec sql
@@ -21,7 +22,10 @@ dcl-proc fetchEmp;
   // sqlcode 0 = row came back. learned to check this after
   // a blank dsply had me debugging the select instead
   if sqlcode = 0;
-    dsply (empName + ' earns $' + %char(salary));
+    // dsply caps at 52 chars, and a varchar expression counts
+    // its declared size. build into a fixed char(50) instead.
+    line = %trim(empName) + ' earns $' + %char(salary);
+    dsply %trimr(line);
   else;
     dsply ('SQL error: ' + %char(sqlcode));
   endif;
