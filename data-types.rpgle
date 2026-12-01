@@ -25,7 +25,7 @@ dcl-proc demoTypes;
   // %char on everything or dsply won't take the numerics
   dsply ('qty=' + %char(qty) + ' price=$' + %char(price));
   dsply ('zip=' + %char(zipCode));
-  dsply %subst(memo: 1: 52);
+  dsply ('memo uses ' + %char(%len(memo)) + ' chars');
   dsply ('date=' + %char(today));
 
   *inlr = *on;
