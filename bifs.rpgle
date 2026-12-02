@@ -16,7 +16,7 @@ dcl-proc demoBifs;
   dsply %trim(raw);
 
   // %scan returns position or 0
-  dsply ('i at pos ' + %char(%scan('z': %trim(raw))));
+  dsply ('z at pos ' + %char(%scan('z': %trim(raw))));
 
   // %subst is 1-based. trips me up every time after python
   dsply %subst(%trim(raw): 1: 6);
@@ -28,7 +28,5 @@ dcl-proc demoBifs;
   // %diff does date math, but you name the unit
   days = %diff(%date(): start: *days);
   dsply ('days since oct 15: ' + %char(days));
-
-  *inlr = *on;
 
 end-proc;

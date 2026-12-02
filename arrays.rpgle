@@ -22,7 +22,7 @@ dcl-proc demoArr;
   endfor;
   dsply ('first score: ' + %char(scores(1)));
 
-  // sorta sorts the array, ascending for numerics.
+  // sorta sorts the array, ascending by default.
   // so the biggest one is sitting at the end now
   sorta scores;
   top = scores(%elem(scores));
@@ -32,7 +32,5 @@ dcl-proc demoArr;
   sales(1).amount = 12.50;
 
   dsply (sales(1).item + ': $' + %char(sales(1).amount));
-
-  *inlr = *on;
 
 end-proc;

@@ -20,6 +20,12 @@ dcl-proc demoLoops;
     i -= 1;
   enddo;
 
+  i = 1;
+  dou i > 3;
+    dsply ('Count up: ' + %char(i));
+    i += 1;
+  enddo;
+
   if sum > 50;
     dsply 'Large total';
   elseif sum > 10;
@@ -27,7 +33,5 @@ dcl-proc demoLoops;
   else;
     dsply 'Small total';
   endif;
-
-  *inlr = *on;
 
 end-proc;

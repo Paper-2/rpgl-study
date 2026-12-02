@@ -8,13 +8,15 @@
 //   https://www.scottklement.com/yajl/
 // yajl is free, one savf install. if it lands somewhere other
 // than library YAJL, change the %parser path below.
+// the yajl library also has to be on the library list or
+// the parse fails.
 
 ctl-opt main(demo);
 
 // what we're parsing into. fields have to match the json keys
 // (see case=convert below, that one cost me an evening)
 dcl-ds member qualified;
-  name   varchar(50);
+  name   varchar(46);
   acctNo packed(10:0);
   active ind;
 end-ds;
@@ -60,10 +62,10 @@ dcl-proc demo;
   endif;
 
 
-  // arrays: the json has to carry its own count, and you
-  // tell data-into what prefix it uses (countprefix=num_).
+  // arrays: data-into fills in num_rates itself, you just tell it
+  // the prefix (countprefix=num_). the json can't send it.
   // feels awkward compared to other languages but it works
-  rateJson = '{"num_rates":2,"rates":'
+  rateJson = '{"rates":'
            + '[{"term":12,"apr":4.9},'
            +  '{"term":36,"apr":5.4}]}';
 
@@ -75,7 +77,5 @@ dcl-proc demo;
     dsply ('term ' + %char(rateList.rates(i).term)
          + 'mo @ ' + %char(rateList.rates(i).apr) + '%');
   endfor;
-
-  *inlr = *on;
 
 end-proc;

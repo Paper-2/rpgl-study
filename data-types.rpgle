@@ -28,6 +28,4 @@ dcl-proc demoTypes;
   dsply ('memo uses ' + %char(%len(memo)) + ' chars');
   dsply ('date=' + %char(today));
 
-  *inlr = *on;
-
 end-proc;

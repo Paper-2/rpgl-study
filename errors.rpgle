@@ -22,6 +22,4 @@ dcl-proc demoErr;
   // not how i expected it to behave at first
   dsply 'still alive after the error';
 
-  *inlr = *on;
-
 end-proc;

@@ -12,8 +12,6 @@ dcl-proc program;
   total = addTax(100: 0.06);
   dsply ('Total with tax: $' + %char(total));
 
-  *inlr = *on;
-
 end-proc;
 
 
@@ -24,8 +22,9 @@ dcl-proc addTax;
     taxRate zoned(5:4)   const;
   end-pi;
 
-  // zoned(5:4) on the rate took a second pass. 0.06 won't
-  // fit in anything with fewer decimal positions
+  // zoned(5:4) on the rate took a second pass. 0.06 only
+  // needs 2 decimal positions, 4 leaves room for rates
+  // like 0.0625
   return amount + (amount * taxRate);
 
 end-proc;

@@ -16,12 +16,11 @@ dcl-proc demoApi;
   dcl-s cmd varchar(100);
 
   // %len(cmd) because qcmdexc wants the length passed in
-  // separately. trimmed varchar keeps that sane
-  cmd = 'SNDMSG MSG(''Hello from RPGLE + API'') TOUSR(PAPER02)';
+  // separately. varchar tracks its own length, so that
+  // stays sane
+  cmd = 'SNDMSG MSG(''Hello from RPGLE + API'') TOUSR(LIZARDOE)';
   qcmdexc(cmd: %len(cmd));
 
   dsply 'Command submitted through QCMDEXC';
-
-  *inlr = *on;
 
 end-proc;

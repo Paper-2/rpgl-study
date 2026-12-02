@@ -14,7 +14,7 @@ dcl-proc fetchEmp;
 
   // :var marks host variables inside the sql
   exec sql
-    select name, salary
+    select firstnme concat ' ' concat lastname, salary
       into :empName, :salary
       from employee
      where empno = :empNum;
@@ -26,10 +26,10 @@ dcl-proc fetchEmp;
     // its declared size. build into a fixed char(50) instead.
     line = %trim(empName) + ' earns $' + %char(salary);
     dsply %trimr(line);
+  elseif sqlcode = 100;
+    dsply ('no employee ' + empNum);
   else;
     dsply ('SQL error: ' + %char(sqlcode));
   endif;
-
-  *inlr = *on;
 
 end-proc;
